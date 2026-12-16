@@ -7,5 +7,8 @@ MAX_NEW_TOKENS = 64
 
 def get_config():
     """Return service configuration values."""
-    # TODO: STUDENT IMPLEMENT
-    pass
+    return {
+        "model_name": MODEL_NAME,
+        "max_input_length": MAX_INPUT_LENGTH,
+        "max_new_tokens": MAX_NEW_TOKENS,
+    }
